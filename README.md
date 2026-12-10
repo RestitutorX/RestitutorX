@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hi, I'm Arin 👋
 
-<!--
-**RestitutorX/RestitutorX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Undergrad at IIT Jodhpur, working toward software engineering, with a focus on **systems, performance, and software supply-chain security**. Competitive programmer on [Codeforces](https://codeforces.com/profile/RestitutorX).
 
-Here are some ideas to get you started:
+#### 🔧 Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What I'm doing | Activity |
+|---|---|---|
+| [Zarf](https://github.com/zarf-dev/zarf) (OpenSSF) | Release signing and verification for the Zarf CLI | [issues & PRs](https://github.com/zarf-dev/zarf/issues?q=involves%3ARestitutorX) |
+| [Privateer](https://github.com/privateerproj/pvtr) (OpenSSF) | CLI and SDK consistency, docs | [issues & PRs](https://github.com/privateerproj/pvtr/issues?q=involves%3ARestitutorX) |
+| [Volcano](https://github.com/volcano-sh/volcano) (CNCF) | Scheduler fixes and Helm chart work | [issues & PRs](https://github.com/volcano-sh/volcano/issues?q=involves%3ARestitutorX) |
+
+#### ✅ Merged
+
+- [WasmEdge #5530](https://github.com/WasmEdge/WasmEdge/pull/5530): docs fix adding `--run-mode=aot` to the AOT example
+
+#### 🛠️ Tools
+
+Go · C++ · C · Python · Git · Linux
