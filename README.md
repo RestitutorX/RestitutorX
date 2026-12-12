@@ -13,6 +13,7 @@ Undergrad at IIT Jodhpur, working toward software engineering, with a focus on *
 #### ✅ Merged
 
 - [WasmEdge #5530](https://github.com/WasmEdge/WasmEdge/pull/5530): docs fix adding `--run-mode=aot` to the AOT example
+- [Privateer pvtr #502](https://github.com/privateerproj/pvtr/pull/502): registered the SDK's `pvtr info` command and removed a conflicting alias, with a test that no two commands share a name
 
 #### 🛠️ Tools
 
